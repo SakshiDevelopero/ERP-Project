@@ -1,0 +1,24 @@
+Create a folder give name:
+then open the folder in cmd:
+
+step 1: install these: 
+pip install transformers datasets
+pip install transformers[torch] accelerate -U
+pip install PyGithub datasets
+pip install flatbuffers
+
+Step 2 : go to your github : url : https://github.com/settings/tokens
+and genereate a  general token
+
+copy and paste it somewere....
+
+
+Step3- Make  a file  collect_data.py: and paste the 1st code in blog : add you token generated in given .....
+
+step 4 create a file fine_tune add secound block of code in article
+
+
+Step 5 Create a another file generatecode.py and add 3rd block of code from article 
+
+
+run each file in order 3,4,5
